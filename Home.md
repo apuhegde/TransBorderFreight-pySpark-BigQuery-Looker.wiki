@@ -1,6 +1,6 @@
-# Steps to recreate the project
-
 # Trans-border freight analysis
+
+## Steps to recreate the project
 
 ### A. Set up GCS account, GCS bucket and VM instance
 
